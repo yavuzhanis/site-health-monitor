@@ -101,6 +101,6 @@
   "https://test2.kapadokya.edu.tr": true,
   "https://turistrehberi.kapadokya.edu.tr": false,
   "https://turizm.kapadokya.edu.tr": true,
-  "https://uzaktanogretim.kapadokya.edu.tr/almsp/": false,
+  "https://uzaktanogretim.kapadokya.edu.tr/almsp/": true,
   "https://yetkim.kapadokya.edu.tr": false
 }
