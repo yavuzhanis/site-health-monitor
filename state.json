@@ -4,7 +4,7 @@
   "https://ai.kapadokya.edu.tr": true,
   "https://anadolu.kapadokya.edu.tr": true,
   "https://api.ozdegerlendirme.kapadokya.edu.tr": false,
-  "https://arastirma.kapadokya.edu.tr": true,
+  "https://arastirma.kapadokya.edu.tr": false,
   "https://arsiv.kapadokya.edu.tr": true,
   "https://asc.kapadokya.edu.tr": true,
   "https://asiksanati.kapadokya.edu.tr": true,
